@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: michielvha/go-ci-action@ab14d6420148179e8d20ecc0b7cb89760193cb37 # v0.1.0
+      - uses: michielvha/go-ci-action@da19bdfe5d21dd4e7b5f5329a7b9185d9d177761 # v0.1.5
 
   # go-ci-action runs go test and golangci-lint, the rest of `make test`.
   checks:
@@ -50,7 +50,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: vhco-pro/version-workflow/.github/workflows/version.yml@46a1ac93fdbd3abaa3a7d17259c5565edd2053c0 # v0.1.2
+    uses: vhco-pro/version-workflow/.github/workflows/version.yml@57e739c366b323aad0961e8c53c6a3a769c90622 # v0.1.4
     with:
       release-app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
     secrets:
